@@ -1,0 +1,128 @@
+[
+  {
+    "variant": "baseline",
+    "side": 640,
+    "tiles": 12,
+    "instructions_k": 313.578,
+    "rep": 0
+  },
+  {
+    "variant": "candidate",
+    "side": 640,
+    "tiles": 12,
+    "instructions_k": 239.741,
+    "rep": 0
+  },
+  {
+    "variant": "candidate",
+    "side": 640,
+    "tiles": 12,
+    "instructions_k": 239.711,
+    "rep": 1
+  },
+  {
+    "variant": "baseline",
+    "side": 640,
+    "tiles": 12,
+    "instructions_k": 313.82,
+    "rep": 1
+  },
+  {
+    "variant": "baseline",
+    "side": 640,
+    "tiles": 12,
+    "instructions_k": 313.564,
+    "rep": 2
+  },
+  {
+    "variant": "candidate",
+    "side": 640,
+    "tiles": 12,
+    "instructions_k": 239.885,
+    "rep": 2
+  },
+  {
+    "variant": "baseline",
+    "side": 256,
+    "tiles": 12,
+    "instructions_k": 239.646,
+    "rep": 0
+  },
+  {
+    "variant": "candidate",
+    "side": 256,
+    "tiles": 12,
+    "instructions_k": 239.595,
+    "rep": 0
+  },
+  {
+    "variant": "candidate",
+    "side": 256,
+    "tiles": 12,
+    "instructions_k": 239.683,
+    "rep": 1
+  },
+  {
+    "variant": "baseline",
+    "side": 256,
+    "tiles": 12,
+    "instructions_k": 239.818,
+    "rep": 1
+  },
+  {
+    "variant": "baseline",
+    "side": 256,
+    "tiles": 12,
+    "instructions_k": 239.572,
+    "rep": 2
+  },
+  {
+    "variant": "candidate",
+    "side": 256,
+    "tiles": 12,
+    "instructions_k": 239.542,
+    "rep": 2
+  },
+  {
+    "variant": "baseline",
+    "side": 640,
+    "tiles": 24,
+    "instructions_k": 595.262,
+    "rep": 0
+  },
+  {
+    "variant": "candidate",
+    "side": 640,
+    "tiles": 24,
+    "instructions_k": 446.774,
+    "rep": 0
+  },
+  {
+    "variant": "candidate",
+    "side": 640,
+    "tiles": 24,
+    "instructions_k": 446.876,
+    "rep": 1
+  },
+  {
+    "variant": "baseline",
+    "side": 640,
+    "tiles": 24,
+    "instructions_k": 595.356,
+    "rep": 1
+  },
+  {
+    "variant": "baseline",
+    "side": 640,
+    "tiles": 24,
+    "instructions_k": 595.268,
+    "rep": 2
+  },
+  {
+    "variant": "candidate",
+    "side": 640,
+    "tiles": 24,
+    "instructions_k": 446.726,
+    "rep": 2
+  }
+]

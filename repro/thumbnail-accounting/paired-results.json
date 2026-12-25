@@ -1,0 +1,302 @@
+[
+  {
+    "variant": "baseline",
+    "side": 640,
+    "tiles": 12,
+    "frames": 91727,
+    "p50_ns": 24667,
+    "p95_ns": 26750,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 0
+  },
+  {
+    "variant": "candidate",
+    "side": 640,
+    "tiles": 12,
+    "frames": 102012,
+    "p50_ns": 20917,
+    "p95_ns": 24084,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 0
+  },
+  {
+    "variant": "candidate",
+    "side": 640,
+    "tiles": 12,
+    "frames": 101242,
+    "p50_ns": 20958,
+    "p95_ns": 23667,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 1
+  },
+  {
+    "variant": "baseline",
+    "side": 640,
+    "tiles": 12,
+    "frames": 90957,
+    "p50_ns": 24750,
+    "p95_ns": 26750,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 1
+  },
+  {
+    "variant": "baseline",
+    "side": 640,
+    "tiles": 12,
+    "frames": 90737,
+    "p50_ns": 24708,
+    "p95_ns": 26667,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 2
+  },
+  {
+    "variant": "candidate",
+    "side": 640,
+    "tiles": 12,
+    "frames": 101297,
+    "p50_ns": 20917,
+    "p95_ns": 22458,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 2
+  },
+  {
+    "variant": "baseline",
+    "side": 256,
+    "tiles": 12,
+    "frames": 102617,
+    "p50_ns": 20708,
+    "p95_ns": 22333,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 0
+  },
+  {
+    "variant": "candidate",
+    "side": 256,
+    "tiles": 12,
+    "frames": 100967,
+    "p50_ns": 21125,
+    "p95_ns": 24000,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 0
+  },
+  {
+    "variant": "candidate",
+    "side": 256,
+    "tiles": 12,
+    "frames": 99152,
+    "p50_ns": 21291,
+    "p95_ns": 24333,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 1
+  },
+  {
+    "variant": "baseline",
+    "side": 256,
+    "tiles": 12,
+    "frames": 100802,
+    "p50_ns": 21083,
+    "p95_ns": 22875,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 1
+  },
+  {
+    "variant": "baseline",
+    "side": 256,
+    "tiles": 12,
+    "frames": 99427,
+    "p50_ns": 21167,
+    "p95_ns": 24125,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 2
+  },
+  {
+    "variant": "candidate",
+    "side": 256,
+    "tiles": 12,
+    "frames": 101132,
+    "p50_ns": 21125,
+    "p95_ns": 24041,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 2
+  },
+  {
+    "variant": "baseline",
+    "side": 640,
+    "tiles": 24,
+    "frames": 47678,
+    "p50_ns": 46791,
+    "p95_ns": 52458,
+    "checksums": "a66397d7f2defa25/b1443e6459cbea25",
+    "rep": 0
+  },
+  {
+    "variant": "candidate",
+    "side": 640,
+    "tiles": 24,
+    "frames": 52518,
+    "p50_ns": 40458,
+    "p95_ns": 47333,
+    "checksums": "a66397d7f2defa25/b1443e6459cbea25",
+    "rep": 0
+  },
+  {
+    "variant": "candidate",
+    "side": 640,
+    "tiles": 24,
+    "frames": 52573,
+    "p50_ns": 39667,
+    "p95_ns": 45416,
+    "checksums": "a66397d7f2defa25/b1443e6459cbea25",
+    "rep": 1
+  },
+  {
+    "variant": "baseline",
+    "side": 640,
+    "tiles": 24,
+    "frames": 47018,
+    "p50_ns": 47166,
+    "p95_ns": 53083,
+    "checksums": "a66397d7f2defa25/b1443e6459cbea25",
+    "rep": 1
+  },
+  {
+    "variant": "baseline",
+    "side": 640,
+    "tiles": 24,
+    "frames": 46193,
+    "p50_ns": 48042,
+    "p95_ns": 54250,
+    "checksums": "a66397d7f2defa25/b1443e6459cbea25",
+    "rep": 2
+  },
+  {
+    "variant": "candidate",
+    "side": 640,
+    "tiles": 24,
+    "frames": 52078,
+    "p50_ns": 39417,
+    "p95_ns": 45375,
+    "checksums": "a66397d7f2defa25/b1443e6459cbea25",
+    "rep": 2
+  },
+  {
+    "variant": "candidate",
+    "side": 256,
+    "tiles": 12,
+    "frames": 99647,
+    "p50_ns": 21125,
+    "p95_ns": 25042,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 3
+  },
+  {
+    "variant": "baseline",
+    "side": 256,
+    "tiles": 12,
+    "frames": 101352,
+    "p50_ns": 20791,
+    "p95_ns": 23000,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 3
+  },
+  {
+    "variant": "baseline",
+    "side": 256,
+    "tiles": 12,
+    "frames": 101022,
+    "p50_ns": 20917,
+    "p95_ns": 23584,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 4
+  },
+  {
+    "variant": "candidate",
+    "side": 256,
+    "tiles": 12,
+    "frames": 101407,
+    "p50_ns": 20917,
+    "p95_ns": 23125,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 4
+  },
+  {
+    "variant": "candidate",
+    "side": 256,
+    "tiles": 12,
+    "frames": 102342,
+    "p50_ns": 20792,
+    "p95_ns": 22459,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 5
+  },
+  {
+    "variant": "baseline",
+    "side": 256,
+    "tiles": 12,
+    "frames": 102067,
+    "p50_ns": 20834,
+    "p95_ns": 23334,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 5
+  },
+  {
+    "variant": "baseline",
+    "side": 256,
+    "tiles": 12,
+    "frames": 101572,
+    "p50_ns": 20792,
+    "p95_ns": 22334,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 6
+  },
+  {
+    "variant": "candidate",
+    "side": 256,
+    "tiles": 12,
+    "frames": 100692,
+    "p50_ns": 20917,
+    "p95_ns": 23583,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 6
+  },
+  {
+    "variant": "candidate",
+    "side": 256,
+    "tiles": 12,
+    "frames": 100857,
+    "p50_ns": 20917,
+    "p95_ns": 23500,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 7
+  },
+  {
+    "variant": "baseline",
+    "side": 256,
+    "tiles": 12,
+    "frames": 102122,
+    "p50_ns": 20791,
+    "p95_ns": 22667,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 7
+  },
+  {
+    "variant": "baseline",
+    "side": 256,
+    "tiles": 12,
+    "frames": 102122,
+    "p50_ns": 20875,
+    "p95_ns": 22416,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 8
+  },
+  {
+    "variant": "candidate",
+    "side": 256,
+    "tiles": 12,
+    "frames": 101957,
+    "p50_ns": 20834,
+    "p95_ns": 22250,
+    "checksums": "64c24062822e9aa5/87519fd7c0160aa5",
+    "rep": 8
+  }
+]
